@@ -1,5 +1,13 @@
 # CLI Study Assistant
 
+## Internship
+
+This project was built during the remote [generative AI internship](https://www.skill-me-intern.in/internships/generative-ai?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
+
+[![SkillMe generative AI internship](https://img.shields.io/static/v1?label=SkillMe&message=generative%20AI%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=2433)
+
+Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=2433
+
 A simple AI-powered study assistant that runs in the terminal, built with Python and Google's Gemini API.
 
 This project allows college students to ask questions and receive AI-generated explanations directly from the command line. It uses environment variables to securely manage API credentials.
