@@ -163,6 +163,6 @@ This project is open-source. You may use, modify, and distribute it under the te
 
 ---
 
-**Author:** YOUR_NAME
+**Author:** Hazza Hafizh
 
 **Project Type:** Beginner Python / Generative AI Project
