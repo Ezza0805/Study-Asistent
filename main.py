@@ -14,7 +14,7 @@ client = genai.Client(api_key=API_KEY)
 SYSTEM_INSTRUCTION = """
 You are a helpful study assistant for a college student.
 Explain concepts clearly and provide practical examples.
-Use Indonesian unless the user requests another language.
+Use english unless the user requests another language.
 """
 
 def ask_llm(prompt):
